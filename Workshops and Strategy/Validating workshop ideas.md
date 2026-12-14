@@ -4,7 +4,7 @@ Once you agree the idea is viable, there are multiple questions you need to find
 - **How appealing is such a digital product? Does it resonate with our target customers?** → When interacting with the prototype, the target audience should report that the product is intuitive and that it addresses some pain points they had recently.
 - **What are operational and tech limitations we need to take into account?** → We need to be able to identify limitations and have a clear plan of overcoming or mitigating them. Otherwise, the product isn’t feasible.
 
-# Ask the experts
+## Ask the experts
 You might cover expert insights before the workshop with the client. Still, there’s a huge value in **letting client workshop participants ask questions to an expert** in the domain and creating a joint set of insights.
 
 The first thing is to identify experts who can provide you with insights on the client’s company and the domain. Some usual suspects:
@@ -31,7 +31,7 @@ Ask the participants to keep their notes in the **rose-thorn-bud fashion**. Rose
 
 After each expert have a quick round of sharing insights and ask participants to **stick their top 5 insights to the joint board**. You want to avoid information overload, so you want them to filter out things that may not be that important.
 
-# Pre-mortem
+## Pre-mortem
 Pre-mortem may seem like an intimidating name for an exercise but it is close to how it sounds. “Pre-” implies before and ‘mortem” means to die. A premortem assesses **risks that could kill or destroy a product** or idea. 
 
 It is important to gather this context **from participants prior to a workshop** to gauge their confidence in the product or idea, as well as to gather unforeseen information that may otherwise be concealed from you or your team such as some internal blocker, market news, or other inhibiting factors that could make the product fall of course or fail. 
@@ -52,7 +52,7 @@ A lightning demo works by quickly covering the product, emphasizing the **core f
 
 Our [ultimate workshop template](https://www.figma.com/file/ih3OpB8A13c9iE40SkLit4/Ultimate-remote-workshop-template?type=whiteboard&node-id=833%3A2128&t=FtxNP3kYONznWMSK-1) covers the goals and the flow of this workshop exercise.
 
-# Evil and crazy 8s
+## Evil and crazy 8s
 **The standard Design sprint exercises aimed at ideation**. Don’t skip those – you’ll end up with a more diverse pool of ideas, and participants will be more engaged.
 
 Evil and Crazy 8s quick overview:
@@ -67,14 +67,14 @@ Evil and Crazy 8s quick overview:
 
 Our [ultimate workshop template](https://www.figma.com/file/ih3OpB8A13c9iE40SkLit4/Ultimate-remote-workshop-template?type=whiteboard&node-id=833%3A2128&t=FtxNP3kYONznWMSK-1) covers the goals and the flow of this workshop exercise.
 
-# Sketch, vote, decide
+## Sketch, vote, decide
 The “put your idea to the paper” part of the process. These three linked exercises will help participants turn their ideas into actual sketches and allow you to set a course for the product prototype.
 
 When you’re committing to a direction, make sure that the Decision-maker is there and that they’re okay with that decision. When in doubt, **go for a riskier direction** – you want to test it out by prototyping.
 
 Our [ultimate workshop template](https://www.figma.com/file/ih3OpB8A13c9iE40SkLit4/Ultimate-remote-workshop-template?type=whiteboard&node-id=833%3A2128&t=FtxNP3kYONznWMSK-1) covers the goals and the flow of this workshop exercise.
 
-# Storyboard and prototype
+## Storyboard and prototype
 Once you have the winning idea and product direction, you need to create a testing scenario. You’ll do it by creating a storyboard.
 
 How to make a storyboard? Go back to your user journey and tag the most important touchpoints that you need to visualize to test out the idea. These steps need to **create a coherent story of usage**. Something relevant and real-life that the target audience would do when using your product.
@@ -85,7 +85,7 @@ Once the storyboard is ready, **write down the research questions** you want ans
 
 Prototyping is the next step. **Align with the Designer** on the user tasks the prototype needs to support. Go for up to four tasks to test out the concept. Make sure those tasks are relevant for real-life usage.
 
-# Concept test
+## Concept test
 Recruit five people that match your target persona. You want actionable feedback to your idea to people who are potential users. Don’t settle for stakeholder or internal feedback. This is the key moment of this stage – real users need to see and use your product so that you can **validate the demand for such a product**.
 
 The user testing interviews are somewhat focused on usability (check [Moderated usability testing chapter](https://infinum.com/handbook/design/research/evaluative-research/moderated-usability-testing)). Still, your main focus is to test the concept – i.e., **does it resonate with the target users?** 
@@ -98,7 +98,7 @@ Your user testing session should have the following three segments:
 
 After five to six interviews, you’ll clearly understand whether or not people find your product appealing. The potential decision is to **persist, pivot or perish**. Don’t sugarcoat it to clients, be open and honest. They don’t want to invest money in something that won’t work and bring them back profits or savings.
 
-# Tech review
+## Tech review
 **Involve a solution architect or a tech lead from the get-go**. It’s not just strategists or designers who should be coming up with ideas. Our tech colleagues also have a creative spark, and they produce great ideas if you follow the steps outlined above.
 
 The additional benefit of having a tech person involved from the beginning is that they can do a tech review of the idea. They can prevent the workshop team from chasing rainbows, and if the prototype is validated by the users, they can create an **outline of the tech architecture**.

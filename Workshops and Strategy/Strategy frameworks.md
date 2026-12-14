@@ -1,4 +1,4 @@
-# Innovation framework
+## Innovation framework
 Digital products are similar to caterpillars, they need to eat a lot (of mental energy) to be **transformed into something else**. While caterpillars go from yucky to beautiful, digital products go from “just an idea” to “launched on production”. Same difference, if you ask us.
 
 This is the list of key learnings we need to obtain and answers to these questions that would signal the idea is business viable.
@@ -15,10 +15,10 @@ Gates? Yes, there are some **claims about the product you need to validate**. Th
 
 **These gates are no-brainers** –  they ensure that the idea can make money for the client, meet user/customer needs, and can actually be done using today’s technology. We’re not SpaceX, clients expect to see something in the AppStore within a few months.
 
-## Gates
+### Gates
 Now we’ll dive a bit deeper into each of the gates and why we set them in this specific way.
 
-### Gate 1: Idea is business viable
+#### Gate 1: Idea is business viable
 This involves **identifying an opportunity** and shaping it into more of a business case than a digital product. We need to think about how this idea would provide value for the client. 
 
 There are three general ways it could do that:
@@ -29,26 +29,26 @@ There are three general ways it could do that:
 
 Our focus is on the business viability of the idea. If the workshop team can’t **devise a way to monetize this idea**, there’s no point in pursuing it any further. To pass this gate, we’ll do some light touch desktop research and use business and product frameworks to put the idea to paper. This ensures we capture all the risky assumptions and can review and discuss those.
 
-### Gate 2: There’s market demand for the idea/solution
+#### Gate 2: There’s market demand for the idea/solution
 Instead of jumping straight to the design sprint, we’ll first validate if the **solution has some legs with our target audience**. Although an idea might look great business-wise, if no one has the user problem we’re trying to solve, it’ll all come to nothing.
 
 By testing solutions explained in a few slides and sticky notes, we **avoid the high prototyping costs** while still learning more about our target audience and validating the value proposition. 
 
 Think of it this way: instead of designing the Uber app, we start by asking people what annoys them the most when visiting a city as a tourist. If they say it’s public transport and being ripped off by the cab drivers, we’re golden.
 
-### Gate 3: Product resonates with the target audience
+#### Gate 3: Product resonates with the target audience
 Once the solution has been validated, it’s time to **raise the fidelity of our idea**. Now we’ll test if our specific solution to that problem, i.e., the digital product, resonates with the target audience.
 
 The solution might be appealing, but it might need some tweaks, even a slight pivot in the value proposition. This is all much easier done before we start with **agile sprints**, and there’s no design or tech debt. 
 
 We’re trying to design and test the product with the target audience quickly. This higher fidelity of the idea ensures we’re getting the USP right and we’re ready to start planning the implementation of the product. 
 
-### Gate 4: Such a product can be designed and developed
+#### Gate 4: Such a product can be designed and developed
 You passed all three previous gates: the product makes sense business-wise, there’s market demand, and our product seems to address that demand. We “just” need to define how we will bring it to market. **It’s no longer “why” and “if”, but “how” and “what”**.
 
 We must create an activities roadmap that’s feasible tech- and operations-wise. Tech needs to be able to support such a value proposition, and both clients and our teams need to be able to **execute that product vision**.
 
-# Lean canvas
+## Lean canvas
 
 “Lean” comes from the concept of a lean startup – meaning you’re doing just enough to be able to market and sell the product. No bells and whistles, only the absolute core of your product’s offering. Lean canvas is here to document your assumptions and iterate through them if needed.
 
@@ -77,7 +77,7 @@ Involve client stakeholders, our internal stakeholder ans SMEs, and (potential) 
 
 The add-on to SWOT is analyzing the relationships between strengths and threats, and weaknesses and opportunities. You’re looking for a way you can **leverage good factors to mitigate the risks of bad factors**.
 
-# PESTLE
+## PESTLE
 We’re going very macro on this one. PESTLE analysis will help you make sense of the business context surrounding your product. SWOT works on product level, while PESTLE goes to the bird eye’s view.
 
 As in SWOT, each letter of this acronym stands for one area of the macro environment that might affect your product. Here’s a list of those areas you should research. Once you have the insights, you can tag them as favorable (+), neutral (0) and negative (-) for you product.
@@ -97,7 +97,7 @@ If this sounds more like a management consultant’s work than product strategis
 
 And regarding management consultants, use their content as a source. Big Four and MBB provide valuable resources for free that can help you speed up this process.
 
-# Porter's five forces
+## Porter's five forces
 Porter's Five Forces analysis is a powerful framework that helps you **assess the competitive forces within an industry**. It provides a structured approach to understanding the dynamics and attractiveness of the market in which your product operates. Ideally, your product will be moving into an uncompetitive market.
 
 Here’s a breakdown of competitive forces that might affect your product:
