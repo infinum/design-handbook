@@ -7,7 +7,7 @@ There are a few key questions we need answered to be able to move into the deliv
 - **How do we plan to bring this product to the market?** Who should be involved on both Infinum's and the client's side? → A robust and feasible plan for educating the user base, converting and retaining them that’s dipped in well-researched user needs.
 - **What are business and user metrics of success, and how will we track them?** → A focus metric that’s clearly connected to the product’s value proposition and a logical and actionable list of supporting metrics that will help guide product development post-launch.
 
-# Value-effort chart
+## Value-effort chart
 The value-effort matrix chart is used as a way to help clients **prioritize features and find their MVP**. On a 4-quadrant chart, value is plotted on the x-axis and effort on the Y, or vice versa. The objective of the exercise is to place the previously created and refined user stories and plot them appropriately on the quadrant where they can be measured and assessed. 
 
 **Start with value**, as this is likely the more important element to consider. Once plotted, utilize a tech representative such as a solutions architect to estimate the effort of the user story best. 
@@ -23,7 +23,7 @@ For a summary of this exercise, see below:
 - Discuss if the story mappings fit the product vision. 
 - Use the outputs of this exercise to create a user story map and **phase roadmap** with the PO/PM, based on the value-effort chart. Discuss this internally with the team.
 
-# User stories mapping
+## User stories mapping
 The roadmap vaguely resembles a table with labeled product phases such as alpha, beta, MVP, and MMP as columns and features or user stories plotted in the rows. 
 
 The idea is to plot user stories in order on a roadmap from left to right, top to bottom, in rows and columns. Rows have bigger features such as login, chat, and similar. Columns show how sophisticated each feature will be in each release and stage.
@@ -32,7 +32,7 @@ A rule of thumb is that as you **progress right in the columns, each new column 
 
 Once the roadmap is complete, it is time to **present it to the client as the v1 and the basis for discussions**. If needed, show this to the stakeholders in the client company and make sure to get their sign-off.
 
-# Analytics framework
+## Analytics framework
 Analytics provide the basis for stakeholders to make decisions in the best interest of the company, and the users, according to the data. In order for analytics to be produced on a product, a data pipeline must first be established within your product and you must have an audience to use or already using the product. 
 
 Analytics colleagues can do their best work when they're **provided user story maps and when they have some designs to reference**. User journeys provide an opportunity to capture and collect various data within your product.
@@ -45,7 +45,7 @@ Some frameworks they might use are FMF or AARRR. It’s up to them to decide dep
 
 Since implementing analytics costs time and money, clients need to see value early on. Allowing them to have a say in building the metrics framework does just that.
 
-# Stakeholder mapping
+## Stakeholder mapping
 You need to know who’ll be talking to and what are the **internal politics within the client's company**. Understanding each person's role, seniority in decision-making, and level of involvement in the workshop will help you create this stakeholder map for you and your team to refer to during critical decision-making periods. 
 
 It is important to enable all participants to share their input but do not forget who gets the final say in some of these decisions. 
@@ -60,7 +60,7 @@ In reality, this means that this person might be able to dedicate a significant 
 
 [Here](https://www.figma.com/file/ih3OpB8A13c9iE40SkLit4/Ultimate-remote-workshop-template?type=whiteboard&node-id=833-2128&t=FtxNP3kYONznWMSK-4) you can find a template for this exercise.
 
-# Flowchart and information architecture
+## Flowchart and information architecture
 This one is a very designer-heavy exercise. You're trying to understand the informational underpinning of the app.
 
 These most often include:
@@ -69,7 +69,7 @@ These most often include:
 - **System attributes**: A list of all the entities withing the app, their characteristics and the way those entities are connected
 - **Flowchart**: Visualization of all (or at least most) of the screens in the app and their mutual connections
 
-### Pro tips
+#### Pro tips
 
 To be effective at creating your information architecture, be sure to follow these recommendations:
 
@@ -80,12 +80,12 @@ To be effective at creating your information architecture, be sure to follow the
 
 [Here](https://infinum.com/handbook/design/design-process/product-design/information-architecture) you can read more on the information architecture.
 
-# GTM canvas
+## GTM canvas
 A strong go-to-market strategy sets the stage to increase the potential to adopt your value proposition and convert a user or customer.
 A GTM canvas is a blueprint for aligning internal stakeholders around what you want to accomplish and what you need to consider when bringing a new product, service, or venture to market.
 GTM usually has two main parts: business landscape and go-to-market approach.
 
-## Business landscape
+### Business landscape
 - **Market Need**, or the problem we are trying to solve
 - **Value Proposition**, or the value of the product or service we deliver, from its benefits to how unique our differentiation is in the market
 - **Competitive Landscape**, or the product or company’s position relative to its competitors
@@ -95,7 +95,7 @@ GTM usually has two main parts: business landscape and go-to-market approach.
 - **Customer Pains**, ie. what user pains does our product solve?
 - **Customer Gains**, ie. what a user gains by using our product?
 
-## Go-to-market approach
+### Go-to-market approach
 - **Release strategy**, or what will be the phases of releases, and what’s the rationale of splitting the product into those phases?
 - **Goals**, or what are we trying to achieve through a digital product, think: fewer calls to the Contact center, more subscriptions, bigger webshop basket, and similar
 - **KPIs**, or goals turned into measurable metrics
@@ -105,7 +105,7 @@ GTM usually has two main parts: business landscape and go-to-market approach.
 
 [Here](https://www.figma.com/file/ih3OpB8A13c9iE40SkLit4/Ultimate-remote-workshop-template?type=whiteboard&node-id=1930-5606&t=MufuH9ajSWqbcR3C-4) you can find a template of GTM canvas.
 
-# Tech limitations
+## Tech limitations
 Understanding the limitations of the technology used in creating your product is a critical step in this process. Many people overestimate the capability of technology while simplifying the amount of sophistication and complexity it requires to create basic applications that run smoothly. 
 
 Exploring and defining technology limitations begins with an understanding of what it is you are trying to build, the services and tools involved in making that a reality, and what is possible given the time, financial resources, and constraints. 

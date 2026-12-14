@@ -3,7 +3,7 @@ Since the introduction of smartphones, motion design has become a vital UX tool.
 Adding motion to user interfaces means doing a lot more than decorating. Animation is a functional element used for giving feedback to an action and helping users understand the app's hierarchy and flow of information. 
  
 
-# When to use motion
+## When to use motion
 
 Before adding animations to a web page or app, ensure that their **goal and purpose are well-defined**. When considering an animation, contemplate the following questions:
 
@@ -23,15 +23,15 @@ Once you worked out the purpose, think about **how to visually approach solving 
 - **As a signifier** - Help users understand how to interact with UI elements. The direction (or other attributes) of the motion signifies the type of acceptable actions. For example, a card that expands from the bottom of the screen towards the top signals to the user that it can be closed by pulling down. A new card that comes from the right of the screen signals that it can be closed by swiping it to the right.
 
 
-# Animation types
+## Animation types
 
-## Transitions
+### Transitions
 
 ![](/img/designprocess-motion-1.gif)
 
 Motion design comes in to help users understand the app flow between screens, making the navigation easier. Another way to use motion design in transitions is during loading times. Why not shorten the waiting time with an interesting animation? Animations help hold users' focus while the device is downloading the necessary data.
 
-## Micro-interactions
+### Micro-interactions
 
 ![](/img/designprocess-motion-2.gif)
 
@@ -53,16 +53,16 @@ What happens to a micro-interaction when conditions change?
 
 Micro-interactions have to be **unobtrusive, brief and subtle.**
 
-## Superfluous animations
+### Superfluous animations
 
 ![](/img/designprocess-motion-3.gif)
 
 Surely, animations can also be simply decorative – as long as they don’t negatively affect user experience. These animations can create a positive experience for the user on a page that's inherently negative (empty states, onboarding flow).
 
 
-# The workflow
+## The workflow
 
-### Step by step guide
+#### Step by step guide
 
 1. Before diving into the motion part, figure out the time and budget constraints:
 
@@ -88,7 +88,7 @@ Surely, animations can also be simply decorative – as long as they don’t neg
 13. After implementation, the Motion Designer should review the implementation.
 
 
-### Project info (provided by designer and/or PM)
+#### Project info (provided by designer and/or PM)
 
 - Who's who on the project (designer, design coordinator, PM)
 - Productive: project and billing point
@@ -96,7 +96,7 @@ Surely, animations can also be simply decorative – as long as they don’t neg
 - If it's an internal project then knowing the budget (available hours) is a must
 
 
-### Preparing assets for handoff to Motion design
+#### Preparing assets for handoff to Motion design
 
 - Properly name layers and groups that need to be animated
 - Avoid clipping content in masks whenever possible
@@ -105,7 +105,7 @@ Surely, animations can also be simply decorative – as long as they don’t neg
 - If you are preparing assets for the Lottie animation, make sure to flatten elements (**CMD ⌘ + E** in Figma) - especially if you have elements with border-radius because Lottie has some problems on iOS and Android with rendering it correctly
 - If you are preparing assets for dribbble, you don’t have to flatten elements
 
-### Access to project files
+#### Access to project files
 
 - Access to Google Drive folder
 - Access to Figma files
@@ -113,14 +113,14 @@ Surely, animations can also be simply decorative – as long as they don’t neg
 - Access to production and/or staging
 - Authorisation for staging when needed (banking apps)
 
-### Achtung!
+#### Achtung!
 
 - **Designers**, keep in mind that we need to schedule motion in advance. If you don't prepare assets on time, we'll need to reschedule the booking.
 - **PMs**, AfterEffects changes aren't as swift as iterations in Figma. Rendering takes time, mid-animation changes result in moving a lot of stuff around, Lottie export might have bugs, and so on. Try to round up all client comments at once and not iterate on an animation bit by bit. 
 
-# The tools
+## The tools
 
-## Principle
+### Principle
 
 [Principle](https://principleformac.com/) — ease of creating animated flow from different applications or web screens through predefined animations allows motion designers to quickly and easily create an animated prototype.
 
@@ -129,19 +129,19 @@ Another big advantage of this software is the easy way of [importing screens](ht
 🔗 [Principle: Documentation](https://principleformac.com/docs.html)<br>
 🔗 [Principle: Tutorials](https://principleformac.com/tutorial.html)
 
-## After Effects
+### After Effects
 
 [Adobe After Effects](https://www.adobe.com/products/aftereffects.html) has always been the most widely used animation tool. Being a more complex tool than Principle, more oriented towards explanatory videos and long-term animations, it is emerging as an essential interface animation tool.
 
 While Principle allows us to create a fast flow and prototypes to present the main interactions of an application, After Effects lets us explore the creation of more complex effects and interactions.
 
-### ZXP
+#### ZXP
 
 Free installer for CEP (Common Extensibility Platform, which enables developers to build integrated panels in Adobe desktop applications).  It will work with any ZXP extension (e.g. aeux, bodymovin, overlord...).  It is a great tool to instal and keep all of your plugins organised in one place.  Just drag and drop the .zxp file to the ZXP interface to install any new plugin. 
 
 ![Frame 1](https://user-images.githubusercontent.com/99874159/184838747-5dca6e6d-3441-456e-b8ef-c886e6f95bfd.png)
 
-### AEUX Plugin
+#### AEUX Plugin
 
 You have created your design in Figma, and now is time to transfer it to After Effects. The easiest way to transfer layers with the least friction between visual design and motion is by the AEUX plugin. 
 
@@ -162,7 +162,7 @@ __Instructions:__
 
 ![Frame 3](https://user-images.githubusercontent.com/99874159/184840712-f299914f-8e04-4a05-890f-e3d90982890d.png)
 
-### OVERLORD Plugin
+#### OVERLORD Plugin
 
 You can easily import illustrator files to after effects by dragging and dropping the file in the AE animation pane, but there is also a helpful plugin to speed up your workflow - Overflow.
 
@@ -177,7 +177,7 @@ Useful after effects plugins for animation:
 - [Motion4](https://www.mtmograph.com/products/motion-3)
 - [Flow](https://aescripts.com/flow/)
 
-### Bodymovin
+#### Bodymovin
 
 Once you have installed the Bodymovin plugin through the ZXP installer, you’ll find it in AE - Window > Extension > Bodymovin. 
 
@@ -188,7 +188,7 @@ If you press “Settings”, you’ll see multiple export modes. Check the “St
 ![Frame 5](https://user-images.githubusercontent.com/99874159/184842175-0c29db44-73d9-46f8-80b9-898465f2dbcc.png)
 
 
-### Lottie
+#### Lottie
 
 [Lottie](https://lottiefiles.com/) renders animations exported from After Effects through the [bodymovin](https://github.com/airbnb/lottie-web) plugin. This makes integrating animated assets in apps and websites quick and easy.
 
@@ -198,7 +198,7 @@ The community is continuously growing – check out more [great examples already
 
 Check the list of [supported features](https://github.com/airbnb/lottie/blob/master/supported-features.md).
 
-## Motion libraries for web projects
+### Motion libraries for web projects
 
 Here are a couple of libraries that can come in handy when creating landing pages with Wordpress:
 
@@ -207,7 +207,7 @@ Here are a couple of libraries that can come in handy when creating landing page
 - [barba.js](https://barba.js.org)
 - [Locomotive scroll](https://locomotivemtl.github.io/locomotive-scroll/)
 
-## 📚 Recommended reading
+### 📚 Recommended reading
 
 - [UI Movement](https://uimovement.com/) (Examples of UI Animations)
 - [Creating Usability with Motion](https://medium.com/ux-in-motion/creating-usability-with-motion-the-ux-in-motion-manifesto-a87a4584ddc) (Article)
