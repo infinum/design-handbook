@@ -54,7 +54,7 @@ If you have just become a coordinator (congrats!), in order to fully understand 
 
 - Discuss the coordination process and a way of working on the project you are assigned with your TL
 - Have a meeting with a former coordinator on a project (in case you are taking over), discuss project setup and the general approach to the coordination goal
-- Have in mind general rules regarding delivering feedback (some mentioned in [this chapter](https://infinum.com/handbook/design/design-process/feedback/getting-back-on-track))
+- Have in mind general rules regarding delivering feedback (some mentioned in [this chapter](https://infinum.com/handbook/design/design-process/gathering-feedback/getting-back-on-track))
 
 ### Coordinating project
 
