@@ -63,7 +63,7 @@ Canvas consists of 11 areas, you need to fill all of them with data:
 - **Cost Structure**: Outline the key costs associated with developing, marketing, and delivering the product. Consider both fixed and variable costs to ensure a realistic view of your business's financial aspects.
 - **Revenue Streams**: Define your revenue model and how you plan to monetize your product. Explore different pricing strategies, such as one-time purchases, subscriptions, or freemium models. Consider how you will generate sustainable revenue in the long term.
 
-#SWOT
+## SWOT
 SWOT stands for **Strengths, Weaknesses, Opportunities, and Threats**. It is an analysis technique used to assess the internal and external factors that can impact a product or organization. By conducting a SWOT analysis, you can gain valuable insights into the product’s current state and future potential.
 
 To perform a SWOT analysis effectively, you should begin by examining the internal strengths and weaknesses of your product.
