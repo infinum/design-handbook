@@ -45,8 +45,26 @@ To protect our clients (and ourselves) from potential future legal troubles, the
 * Inform the client: You must inform the client that the legal ownership and copyright of the AI-generated asset are not fully established or guaranteed due to its method of creation.
 * Obtain **written approval:** You must obtain **written consent** from the client that they acknowledge the risk outlined above and approve the use of the specific AI-generated assets in their project.
 
-These steps apply to all new and ongoing projects utilizing these assets. If you have any questions about this policy or need clarification on anything, feel free to contact Kata Juras or our Legal Affairs Director Dora Stulić.
+These steps apply to all new and ongoing projects utilizing these assets. 
 
+###Labelling AI-generated images
+
+Under [Article 50 of the EU AI Act](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act), deepfakes must carry a **visible label**. For images, a deepfake is a picture made or edited with AI that looks like a real photo of people, objects, places, or events, and could make someone believe it is real. The rule aims to reduce the risk of impersonation, deception, disinformation, manipulation, and fraud.
+
+The image does not have to show a real person or thing. **A generated person who does not exist, but looks like they could, still needs a label.**
+
+When should you label it?
+* **Label it:** If the image shows something that exists or could exist, and someone could think it's real. For example, a photorealistic person, a realistic apartment interior, or a product on a table that looks like a real photo.
+* **No label needed:** If the image is clearly unrealistic and could not mislead an average person. For example, a flying man, an elephant riding a bike, or an illustration that is clearly not realistic.
+
+When an image needs a label:
+
+* **Make the label visible:** The label must be clear and easy to see. The hidden marking that the AI tool adds is not enough on its own.
+* **Keep the machine-readable marking:** Companies that make AI tools must mark their images as AI-made in a way machines can read. Do not remove this marking.
+
+For more details, read the [European Commission FAQ on Article 50](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act).
+
+If you have any questions about this policy or need clarification on anything, feel free to contact Kata Juras or our Legal Affairs Director Dora Stulić.
 
 ## Prompt writing tips
 **Ask to assume the role of an expert:**
