@@ -43,7 +43,7 @@ Two steps in creating a good pre-mortem document.
 
 Our [ultimate workshop template](https://www.figma.com/file/ih3OpB8A13c9iE40SkLit4/Ultimate-remote-workshop-template?type=whiteboard&node-id=0%3A1&t=SwnSP0dKFFtVCESW-1) covers the goals and the flow of this workshop exercise. You should use it when preparing your agenda and workshop board (be it online or remote).
 
-#Lightning demo
+## Lightning demo
 Lightning demos are a great way to get the entire group to **find apps and products that could be inspirations for ours**. No, this doesn't mean just "copy your competitors". 
 
 Look for products from other domains that **solve a similar problem for users** as the app you're working on. For instance, both food delivery and fashion e-commerce apps solve a similar problem for users: find a thing that works best for them.
